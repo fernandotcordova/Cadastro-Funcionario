@@ -3,7 +3,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![License MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)
 
-- Sistema desktop desenvolvido em Java para gerenciamento e cadastro de funcionários, aplicando os pilares da Programação Orientada a Objetos (POO) e o padrão de projeto DAO.
+- Sistema desktop desenvolvido em Java para gerenciamento e cadastro de funcionários, aplicando os pilares da Programação Orientada a Objetos (POO) e o padrão de projeto DAO. **NÃO HÁ UTILIZAÇÃO DE NENHUM BANCO DE DADOS NESSA APLICAÇÃO, COM SALVAMENTO ESTRITAMENTE LOCAL E PASSAGEIRO**
 > ⚠️ **AVISO IMPORTANTE:** Este é um sistema estritamente acadêmico. 
 ---
 
@@ -42,6 +42,5 @@
 ### Passo a passo
 1. Clone este repositório:
    ```bash
-   git clone https://github.com/seu-usuario/Cadastro-Funcionario.git
+   git clone https://github.com/fernandotcordova/Cadastro-Funcionario.git
    ```
-   
